@@ -1,4 +1,4 @@
-<h1 align="center">🗲 Hey there, I'm Vaibhav !</h1>
+<h1 align="center">🗲 Hey there,  I'm Vaibhav !</h1>
 
 <p align="center"><em> Building and optimizing AI/ML solutions, combining Full-Stack development and System Architecture for real-world impact. </p></em>
 
